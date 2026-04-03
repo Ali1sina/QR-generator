@@ -1,0 +1,163 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #1a1d23;
+    background-image: radial-gradient(circle at 20% 50%, rgba(73, 78, 234, 0.15) 0%, transparent 50%),
+                      radial-gradient(circle at 80% 20%, rgba(73, 78, 234, 0.1) 0%, transparent 40%);
+}
+
+.container {
+    width: 420px;
+    padding: 40px 35px;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.4);
+    text-align: center;
+}
+
+.title {
+    font-size: 26px;
+    font-weight: 700;
+    color: #1a1d23;
+    letter-spacing: -0.5px;
+    margin-bottom: 4px;
+}
+
+.subtitle {
+    font-size: 14px;
+    color: #888;
+    font-weight: 400;
+    margin-bottom: 24px;
+}
+
+/* Input-Bereich */
+.input-wrapper {
+    position: relative;
+    margin-bottom: 16px;
+}
+
+.input-wrapper input {
+    width: 100%;
+    height: 52px;
+    padding: 10px 40px 10px 16px;
+    font-size: 14px;
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    outline: none;
+    transition: border-color 0.3s, box-shadow 0.3s;
+    color: #333;
+    background: #fafafa;
+}
+
+.input-wrapper input:focus {
+    border-color: #494eea;
+    background: #fff;
+    box-shadow: 0 0 0 4px rgba(73, 78, 234, 0.1);
+}
+
+.input-icon {
+    position: absolute;
+    right: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 16px;
+    pointer-events: none;
+    opacity: 0.4;
+}
+
+/* Generate-Button */
+button#generateBtn {
+    width: 100%;
+    height: 52px;
+    border: none;
+    outline: none;
+    background: #494eea;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s, box-shadow 0.2s;
+    box-shadow: 0 6px 20px rgba(73, 78, 234, 0.35);
+    letter-spacing: 0.3px;
+}
+
+button#generateBtn:hover {
+    background: #3a3fd0;
+    box-shadow: 0 8px 25px rgba(73, 78, 234, 0.45);
+}
+
+button#generateBtn:active {
+    transform: scale(0.98);
+}
+
+/* QR-Bild Box */
+#imgBox {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.6s ease, margin 0.6s ease, opacity 0.5s ease;
+    opacity: 0;
+    border-radius: 12px;
+}
+
+#imgBox.show-image {
+    max-height: 320px;
+    margin-top: 24px;
+    opacity: 1;
+    border: 2px solid #e8e8e8;
+    background: #fafafa;
+    padding: 16px 16px 12px;
+}
+
+#imgBox img {
+    width: 180px;
+    height: 180px;
+    display: block;
+    margin: 0 auto 12px;
+    border-radius: 6px;
+}
+
+/* Download-Button */
+button#downloadBtn {
+    width: 100%;
+    height: 42px;
+    border: 2px solid #494eea;
+    outline: none;
+    background: transparent;
+    color: #494eea;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+}
+
+button#downloadBtn:hover {
+    background: #494eea;
+    color: #fff;
+}
+
+/* Fehler-Animation */
+input.error {
+    border-color: #e53e3e !important;
+    box-shadow: 0 0 0 4px rgba(229, 62, 62, 0.15) !important;
+    animation: shake 0.08s linear 6;
+}
+
+@keyframes shake {
+    0%   { transform: translateX(0); }
+    25%  { transform: translateX(-4px); }
+    75%  { transform: translateX(4px); }
+    100% { transform: translateX(0); }
+}
