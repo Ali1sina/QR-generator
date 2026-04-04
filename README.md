@@ -1,5 +1,6 @@
 QR Code Generator
 Ein browserbasierter QR-Code-Generator, mit dem sich beliebige Texte und URLs sofort in einen QR-Code umwandeln lassen – inklusive Download-Funktion.
+
 🚀 Live Demo
 
 Datei index.html einfach im Browser öffnen – keine Installation nötig.
