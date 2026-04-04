@@ -1,4 +1,5 @@
 QR Code Generator
+
 Ein browserbasierter QR-Code-Generator, mit dem sich beliebige Texte und URLs sofort in einen QR-Code umwandeln lassen – inklusive Download-Funktion.
 
 🚀 Live Demo
@@ -13,12 +14,16 @@ Datei index.html einfach im Browser öffnen – keine Installation nötig.
 - Responsives, übersichtliches Design
 
 🛠️ Technologien
+
 TechnologieVerwendungHTML5Struktur der SeiteCSS3Styling & LayoutJavaScriptLogik & DOM-ManipulationQR Code APIGenerierung des QR-Codes via externem Dienst
+
 📁 Projektstruktur
+
 QR-generator/
 ├── index.html   # Hauptseite
 ├── style.css    # Stylesheet
 └── script.js    # JavaScript-Logik
+
 💡 Was ich gelernt habe
 
 - Umgang mit externen APIs in JavaScript
